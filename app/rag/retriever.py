@@ -1,13 +1,7 @@
-from fastapi import Depends
-from langchain_google_genai import GoogleGenerativeAIEmbeddings
-from langchain_core.tools import tool
-from sqlalchemy.ext.asyncio import AsyncSession
-from sqlalchemy import text
 import uuid
 import logging
 
-from app.config import settings
-from app.core.db import get_db, vector_store
+from app.core.db import vector_store
 
 logger = logging.getLogger(__name__)
 
